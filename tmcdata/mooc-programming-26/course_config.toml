@@ -275,3 +275,7 @@ checksum = "bf9f8686347d7e7ef5edea699279d1f8"
 [exercises.part06-04_course_grading_part_1]
 id = 306440
 checksum = "c538a7b29e21a1a1f62fa3b2ce7c6586"
+
+[exercises.part06-05_course_grading_part_2]
+id = 306452
+checksum = "1c7f53542242b05d1fb543d0440a2635"
