@@ -1,7 +1,13 @@
-student_info = input("Student information: ")
-exercise_data = input("Exercises completed: ")
-exams_data = input("Exam points: ")
-
+if True:
+    # this is never executed
+    student_info = input("Student information: ")
+    exercises_file = input("Exercises completed: ")
+    exams_points_file = input("Exams points: ")
+else:
+    # hard-coded input
+    student_info = "students3.csv"
+    exercises_file = "exercises3.csv"
+    exams_points_file = "exam_points3.csv"
 
 students = {}
 with open(student_info) as std_file:
@@ -14,8 +20,8 @@ with open(student_info) as std_file:
             continue
         students[parts[0]] = f'{parts[1]} {parts[2]}'
 
-exercise_info = {}
-with open(exercise_data) as exe_file:
+exercises = {}
+with open(exercises_file) as exe_file:
     # data cleaning
     for line in exe_file:
         line = line.strip()
@@ -24,37 +30,56 @@ with open(exercise_data) as exe_file:
         parts = line.split(';')
 
         # getting data into dictionary
-        id = parts[0]
-        if id == 'id':
+        student_id = parts[0]
+        if student_id == 'id':
             continue
 
-        exercise_info[id] = []
+        numbers= []
         for exercise in parts[1: ]:
-            exercise_info[id].append(int(exercise))
+            numbers.append((int(exercise)))
 
-exams_points = {}
-with open(exams_data) as exam_point:
-    for line in exam_point:
+        exercises[student_id] = sum(numbers)
+
+exam_points = {}
+with open(exams_points_file) as exams_file:
+    # data cleaning
+    for line in exams_file:
         line = line.strip()
-
         if line == '':
             continue
         parts = line.split(';')
 
-        # storing data into the exam_point dictionary
-        id = parts[0]
-        if id == 'id':
+        # getting data into dictionary
+        student = parts[0]
+        if student == 'id':
             continue
-        exams_points[id] = []
-        for point in parts[1: ]:
-            exams_points[id].append(int(point))
+
+        numbers= []
+        for exam in parts[1: ]:
+            numbers.append((int(exam)))
+        exam_points[student] = sum(numbers)
 
 # Student and total number of exercise done
-for id, name in students.items():
-    if id in exercise_info:
-        total_exam_point = 0
-        for number in exercise_info[id]:
-            total_exam_point += number
+for student, name in students.items():
+        exercise_points = exercises[student] // 4
+        grade_points = exercise_points + exam_points[student]
 
-        print(f'{name} {total_exam_point}')
+        if grade_points >= 28:
+            grade = 5
+        elif grade_points >= 24:
+            grade = 4
+        elif grade_points >= 21:
+            grade = 3
+        elif grade_points >= 18:
+            grade = 2
+        elif grade_points >= 15:
+            grade = 1
+        else:
+            grade = 0
+
+        print(f"{name} {grade}")
+
+
+
+
     
