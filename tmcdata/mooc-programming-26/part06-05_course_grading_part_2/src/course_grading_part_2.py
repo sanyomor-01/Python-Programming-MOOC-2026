@@ -78,8 +78,3 @@ for student, name in students.items():
             grade = 0
 
         print(f"{name} {grade}")
-
-
-
-
-    
