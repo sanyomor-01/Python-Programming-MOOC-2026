@@ -287,3 +287,7 @@ checksum = "748817b63a2d3e137f2a49c7f9fd0021"
 [exercises.part06-07_spellchecker]
 id = 306454
 checksum = "ec58a96d7c384bfef9179f834f21f26d"
+
+[exercises.part06-08_recipe_search]
+id = 306447
+checksum = "dc3e93a271f55d5168fa0b30aec437c6"
