@@ -1,7 +1,7 @@
 def read_file(filename: str) -> list:
     recipes = []
 
-    with open('recipes1.txt') as recipe_file:
+    with open(filename) as recipe_file:
         current = []
 
         for line in recipe_file:
@@ -25,4 +25,20 @@ def read_file(filename: str) -> list:
             }
             recipes.append(recipe_dict)
     return recipes
+
+# searching for recipe by name
+def search_by_name(filename, word):
+    recipes = read_file(filename)
+
+    found = []
+    for recipe in recipes:
+        if word.lower() in recipe['name'].lower():
+            found.append(recipe["name"])
+    return found
+
+
+if __name__ == "__main__":
+    found_recipes = search_by_name('recipes1.txt', 'cake')
+    for recipe in found_recipes:
+        print(recipe)
 
