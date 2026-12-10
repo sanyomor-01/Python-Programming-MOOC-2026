@@ -36,9 +36,23 @@ def search_by_name(filename, word):
             found.append(recipe["name"])
     return found
 
+# search by time
+def search_by_time(filename, prep_time:int):
+    recipes = read_file(filename)
+
+    found = []
+    for recipe in recipes:
+        if  recipe['time'] <= prep_time:
+            found.append(f"{recipe['name']}, preparation time {recipe['time']} min")
+    return found
+    
+
 
 if __name__ == "__main__":
     found_recipes = search_by_name('recipes1.txt', 'cake')
     for recipe in found_recipes:
         print(recipe)
+    find_by_time = search_by_time('recipes1.txt', 20)
 
+    for recipe in find_by_time:
+        print(recipe)
