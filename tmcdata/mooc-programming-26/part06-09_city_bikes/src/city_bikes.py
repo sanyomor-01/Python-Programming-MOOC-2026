@@ -15,24 +15,34 @@ def get_station_data(filename: str):
 
 # calculating distance between 2 stations
 def distance(stations: dict, station1: str, station2: str):
-    coordinates1 = stations[station1]
-    coordinates2 = stations[station2]
 
-    longitude1 = coordinates1[0]
-    latitude1 = coordinates1[1]
-    longitude2 = coordinates2[0]
-    latitude2 = coordinates2[1]
+    x_km = (stations[station1][0]- stations[station2][0]) * 55.26
+    y_km = (stations[station1][1]- stations[station2][1]) * 111.2
 
-    x_km = (longitude1 - longitude2) * 55.26
-    y_km = (latitude1 - latitude2) * 111.2
     distance_km = math.sqrt(x_km**2 + y_km**2)
     return distance_km
 
-# if __name__ == "__main__":
-#     stations = get_station_data('stations1.csv')
+def greatest_distance(stations: dict) -> tuple:
+    greatest = 0
+    station1 = ''
+    station2 = ''
 
-#     d = distance(stations, "Designmuseo", "Hietalahdentori")
-#     print(d)
+    for first in stations:
+        for second in stations:
+            if first >= second:
+                continue
+            current_distance = distance(stations, first, second)
 
-#     d = distance(stations, "Viiskulma", "Kaivopuisto")
-#     print(d)
+            if current_distance > greatest:
+                greatest = current_distance
+                station1 = first
+                station2 = second
+    return station1, station2, greatest
+    
+
+if __name__ == "__main__":
+    stations = get_station_data("stations1.csv")
+
+    station1, station2, greatest = greatest_distance(stations)
+
+    print(station1, station2, greatest)
