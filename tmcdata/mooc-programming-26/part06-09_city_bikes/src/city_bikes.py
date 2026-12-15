@@ -38,7 +38,26 @@ def greatest_distance(stations: dict) -> tuple:
                 station1 = first
                 station2 = second
     return station1, station2, greatest
-    
+
+# smallest distance
+
+def smallest_distance(stations: dict) -> tuple:
+    smallest = None
+    station1 = ''
+    station2 = ''
+
+    for first in stations:
+        for second in stations:
+                if first >= second:
+                    continue
+                current_distance = distance(stations, first, second)
+
+                if smallest is None or current_distance < smallest:
+                    smallest = current_distance
+                    station1 = first
+                    station2 = second
+
+    return station1, station2, smallest
 
 if __name__ == "__main__":
     stations = get_station_data("stations1.csv")
