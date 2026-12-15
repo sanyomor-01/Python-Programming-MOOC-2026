@@ -299,3 +299,7 @@ checksum = "78dae11b3e75f8ef017ecf7f8dcb114a"
 [exercises.part06-10_inscription]
 id = 306445
 checksum = "3226ccd3e0eda4c27a834cb9e5614a6e"
+
+[exercises.part06-11_diary]
+id = 306444
+checksum = "ce6205a44c58bd429341d34408a9a7c7"
