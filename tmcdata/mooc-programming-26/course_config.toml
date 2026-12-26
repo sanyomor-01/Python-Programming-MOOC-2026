@@ -315,3 +315,7 @@ checksum = "02b62d2688636c0b194db22ef615f853"
 [exercises.part06-14_course_grading_part_4]
 id = 306439
 checksum = "46181fedd194b0226d5ae01f1b5ab612"
+
+[exercises.part06-15_word_search]
+id = 306443
+checksum = "3ca96ff6e6ee12c209c99bb4b623d0a8"
