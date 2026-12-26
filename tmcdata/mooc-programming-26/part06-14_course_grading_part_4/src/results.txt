@@ -1,0 +1,12 @@
+Data Structures and Algorithms, 10 study credits
+======================================
+name                          exec_nbr  exec_pts. exm_pts.  tot_pts.  grade     
+pekka peloton                 25        6         9         15        1         
+jaana javanainen              30        7         11        18        2         
+liisa virtanen                34        8         14        22        3         
+donald frump                  40        10        0         10        0         
+john doe                      36        9         10        19        2         
+angela tarkel                 16        4         13        17        1         
+karkki eila                   26        6         10        16        1         
+alan turing                   24        6         17        23        3         
+ada lovelace                  26        6         24        30        5         

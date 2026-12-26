@@ -62,6 +62,16 @@ with open(exams_points_file) as exams_file:
 
 # Student and total number of exercise done
 
+with open(course_info) as course:
+    for line in course:
+        parts = line.strip().split(':') 
+        for part in parts:
+            if part[0] =='name':
+                course_name = parts[1]
+            elif parts[0] == 'study credits':
+                study_credits = parts[1]
+
+
 print(f"{'name':30}{'exec_nbr':<10}{'exec_pts.':<10}{'exm_pts.':<10}{'tot_pts.':<10}{'grade':<10}")
 for student, name in students.items():
         exercise_points = exercises[student] // 4

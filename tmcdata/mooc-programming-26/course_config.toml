@@ -311,3 +311,7 @@ checksum = "74706a37234d394df3c884c1cfadf65c"
 [exercises.part06-13_store_personal_data]
 id = 306438
 checksum = "02b62d2688636c0b194db22ef615f853"
+
+[exercises.part06-14_course_grading_part_4]
+id = 306439
+checksum = "46181fedd194b0226d5ae01f1b5ab612"
