@@ -1,7 +1,5 @@
 def filter_solutions():
-    with open('solutions.csv') as sol_file,\
-        open('correct.csv', 'w') as correct_file,\
-        open('incorrect.csv', 'w') as incorrect_file:
+    with open('solutions.csv') as sol_file,open('correct.csv', 'w') as correct_file, open('incorrect.csv', 'w') as incorrect_file:
 
         for line in sol_file:
             line = line.strip()
