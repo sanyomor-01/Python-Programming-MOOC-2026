@@ -319,3 +319,7 @@ checksum = "46181fedd194b0226d5ae01f1b5ab612"
 [exercises.part06-15_word_search]
 id = 306443
 checksum = "3ca96ff6e6ee12c209c99bb4b623d0a8"
+
+[exercises.part06-16_dictionary_file]
+id = 306449
+checksum = "e77bf7961847a89effa50bd41212baab"
