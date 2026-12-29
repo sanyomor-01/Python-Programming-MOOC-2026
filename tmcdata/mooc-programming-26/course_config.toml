@@ -323,3 +323,7 @@ checksum = "3ca96ff6e6ee12c209c99bb4b623d0a8"
 [exercises.part06-16_dictionary_file]
 id = 306449
 checksum = "e77bf7961847a89effa50bd41212baab"
+
+[exercises.part06-17_read_input]
+id = 306442
+checksum = "0df738470f8991e0d7b6a0962475fe3e"
