@@ -327,3 +327,7 @@ checksum = "e77bf7961847a89effa50bd41212baab"
 [exercises.part06-17_read_input]
 id = 306442
 checksum = "0df738470f8991e0d7b6a0962475fe3e"
+
+[exercises.part06-18_parameter_validation]
+id = 306451
+checksum = "1db239594ab7048945cbbab82ca9d99f"

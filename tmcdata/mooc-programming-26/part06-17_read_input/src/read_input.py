@@ -1,8 +1,7 @@
 def read_input(string,lower,upper):
     while True:
         try:
-            input_str = input(string)
-            number = int(input_str)
+            number = int(input(string))
             if number > lower and number < upper:
                 return number
         except ValueError:
