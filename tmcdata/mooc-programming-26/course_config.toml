@@ -331,3 +331,7 @@ checksum = "0df738470f8991e0d7b6a0962475fe3e"
 [exercises.part06-18_parameter_validation]
 id = 306451
 checksum = "1db239594ab7048945cbbab82ca9d99f"
+
+[exercises.part06-19_incorrect_lottery_numbers]
+id = 306448
+checksum = "73356d105f9bb9686516e6c580a3ff54"
